@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "worldkits",
+  "version": "${version}",
+  "name": "World Kits",
+  "description": "Choose a saved kit on the Create World screen.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.worldkits.WorldKitsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
